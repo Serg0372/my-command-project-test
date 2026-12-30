@@ -18,9 +18,11 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+<link rel="preload" as="style" href="https://unpkg.com/aos@2.3.1/dist/aos.css" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" /></noscript>
     
     <title>Vyshyvanka Vibes</title>
+    <meta name="description" content="Vyshyvanka Vibes — traditional Ukrainian embroidered shirts, collections, and custom orders." />
     <script type="module" crossorigin src="/my-command-project-test/commonHelpers.js"></script>
     <link rel="stylesheet" href="/my-command-project-test/assets/index-bc10681a.css">
   </head>
@@ -28,7 +30,7 @@
     <header class="header">
   <div class="container header-container">
     <nav class="header-nav">
-      <a href="./index.html">
+      <a href="./index.html" aria-label="Vyshyvanka Vibes home">
   <img
     class="header-img"
     src="/my-command-project-test/assets/logo-b56664e2.svg"
@@ -63,7 +65,7 @@
           <a
             href="https://www.facebook.com/goITclub/"
             class="header-social-link"
-          >
+           aria-label="Facebook">
             <svg class="header-social-icon" width="28" height="28">
               <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-facebook"></use>
             </svg>
@@ -73,21 +75,21 @@
           <a
             href="https://www.instagram.com/goitclub/"
             class="header-social-link"
-          >
+           aria-label="Instagram">
             <svg class="header-social-icon" width="28" height="28">
               <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-instagram"></use>
             </svg>
           </a>
         </li>
         <li class="header-social-item">
-          <a href="https://www.youtube.com/c/GoIT" class="header-social-link">
+          <a href="https://www.youtube.com/c/GoIT" class="header-social-link" aria-label="YouTube">
             <svg class="header-social-icon" width="28" height="28">
               <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-youtube"></use>
             </svg>
           </a>
         </li>
       </ul>
-      <button class="header-btn-burger" type="button" open-modal>
+      <button class="header-btn-burger" type="button" aria-label="Open mobile menu" open-modal>
         <svg class="header-icon-burger" width="36" height="24">
           <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-burger"></use>
         </svg>
@@ -151,7 +153,7 @@
               srcset="/my-command-project-test/assets/desk-hero-white-a7d3cb6e.jpg 1x, /my-command-project-test/assets/desk-hero-white@2x-930956d8.jpg 2x"
               media="(max-width: 767px)"
             />
-            <img src="/my-command-project-test/assets/mob-hero-white-90248723.jpg" alt="Girl in blouse" />
+            <img src="/my-command-project-test/assets/mob-hero-white-90248723.jpg" alt="Girl in blouse"  fetchpriority="high" />
           </picture>
                 </div>
                 <div class="carousel-item">
@@ -174,24 +176,15 @@
                 <div class="carousel-item">
                     <picture>
                         <source
-              srcset="
-                /img/hero/mob/mob-hero-blue.jpg     1x,
-                /img/hero/mob/mob-hero-blue.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/mob-hero-blue-21fbd7e5.jpg 1x, /my-command-project-test/assets/mob-hero-blue@2x-1d298e14.jpg 2x"
               media="(min-width: 1158px)"
             />
             <source
-              srcset="
-                /img/hero/tab/tab-hero-blue.jpg     1x,
-                /img/hero/tab/tab-hero-blue.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/tab-hero-blue-2b3bad0c.jpg 1x, /my-command-project-test/assets/tab-hero-blue@2x-d89ff220.jpg 2x"
               media="(min-width: 768px)"
             />
             <source
-              srcset="
-                /img/hero/desk/desk-hero-blue.jpg     1x,
-                /img/hero/desk/desk-hero-blue.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/desk-hero-blue-f2b399df.jpg 1x, /my-command-project-test/assets/desk-hero-blue@2x-65cc3a49.jpg 2x"
               media="(max-width: 767px)"
             />
             <img src="/my-command-project-test/assets/mob-hero-blue-21fbd7e5.jpg" alt="Girl in blouse" />
@@ -200,24 +193,15 @@
                 <div class="carousel-item">
                     <picture>
                         <source
-              srcset="
-                /img/hero/mob/mob-hero-brown.jpg     1x,
-                /img/hero/mob/mob-hero-brown.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/mob-hero-brown-08689847.jpg 1x, /my-command-project-test/assets/mob-hero-brown@2x-9d66209d.jpg 2x"
               media="(min-width: 1158px)"
             />
             <source
-              srcset="
-                /img/hero/tab/tab-hero-brown.jpg     1x,
-                /img/hero/tab/tab-hero-brown.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/tab-hero-brown-1bddc50d.jpg 1x, /my-command-project-test/assets/tab-hero-brown@2x-3d094ea1.jpg 2x"
               media="(min-width: 768px)"
             />
             <source
-              srcset="
-                /img/hero/desk/desk-hero-brown.jpg     1x,
-                /img/hero/desk/desk-hero-brown.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/desk-hero-brown-cf68d84d.jpg 1x, /my-command-project-test/assets/desk-hero-brown@2x-342bf0c8.jpg 2x"
               media="(max-width: 767px)"
             />
             <img src="/my-command-project-test/assets/mob-hero-brown-08689847.jpg" alt="Girl in blouse" />
@@ -226,24 +210,18 @@
                 <div class="carousel-item">
                     <picture>
                         <source
-              srcset="
-                /img/hero/mob/mob-hero-white-blue.jpg     1x,
-                /img/hero/mob/mob-hero-white-blue.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/mob-hero-white-blue-579399f9.jpg 1x, /my-command-project-test/assets/mob-hero-white-blue@2x-f6dfed75.jpg 2x"
               media="(min-width: 1158px)"
             />
             <source
               srcset="
                 /img/hero/tab/tab-hero-white-blue.jpg     1x,
-                /img/hero/tab/tab-hero-white-blue.@2x.jpg 2x
+                /img/hero/tab/tab-hero-white-blue@2x.jpg 2x
               "
               media="(min-width: 768px)"
             />
             <source
-              srcset="
-                /img/hero/desk/desk-hero-white-blue.jpg     1x,
-                /img/hero/desk/desk-hero-white-blue.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/desk-hero-white-blue-9b483e4c.jpg 1x, /my-command-project-test/assets/desk-hero-white-blue@2x-a736a2c4.jpg 2x"
               media="(max-width: 767px)"
             />
             <img
@@ -255,24 +233,15 @@
                 <div class="carousel-item">
                     <picture>
                         <source
-              srcset="
-                /img/hero/mob/mob-hero-green.jpg     1x,
-                /img/hero/mob/mob-hero-green.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/mob-hero-green-750d0dc8.jpg 1x, /my-command-project-test/assets/mob-hero-green@2x-dbeac417.jpg 2x"
               media="(min-width: 1158px)"
             />
             <source
-              srcset="
-                /img/hero/tab/tab-hero-green.jpg     1x,
-                /img/hero/tab/tab-hero-green.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/tab-hero-green-b1768a95.jpg 1x, /my-command-project-test/assets/tab-hero-green@2x-ab2ea3ed.jpg 2x"
               media="(min-width: 768px)"
             />
             <source
-              srcset="
-                /img/hero/desk/desk-hero-green.jpg     1x,
-                /img/hero/desk/desk-hero-green.@2x.jpg 2x
-              "
+              srcset="/my-command-project-test/assets/desk-hero-green-f65c4e27.jpg 1x, /my-command-project-test/assets/desk-hero-green@2x-c3c2e8bf.jpg 2x"
               media="(max-width: 767px)"
             />
             <img src="/my-command-project-test/assets/mob-hero-green-750d0dc8.jpg" alt="Girl in blouse" />
@@ -1036,14 +1005,42 @@
   </div>
 </footer>
 
-    ENOENT: no such file or directory, open '/home/runner/work/my-command-project-test/my-command-project-test/src/partials/menu.html'
+    <div class="backdrop-menu is-open js-menu-container" id="mobile-menu">
+  <div class="mobile-menu-modal">
+    <address>
+      <a class="mobile-menu-phone-link" href="tel:+380684439426"
+        >+380 (68) 443-94-26</a
+      >
+    </address>
+    <button class="mobile-menu-btn-close js-close-menu" type="button" aria-label="Close mobile menu">
+      <svg class="mobile-menu-icon-close">
+        <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-x"></use>
+      </svg>
+    </button>
+    <ul class="mobile-menu-list">
+      <li class="mobile-menu-item">
+        <a href="#about-us" class="mobile-menu-link">About us</a>
+      </li>
+      <li class="mobile-menu-item">
+        <a href="#our-collection" class="mobile-menu-link">Our collection</a>
+      </li>
+      <li class="mobile-menu-item">
+        <a href="#customer-order" class="mobile-menu-link">Customer-order</a>
+      </li>
+      <li class="mobile-menu-item">
+        <a href="#testimonials" class="mobile-menu-link">Testimonials</a>
+      </li>
+    </ul>
+  </div>
+</div>
+
     <!-- ======= Button UP - DOWN ======= -->
-<a class="arrow-up" href="#" id="ToTop">
+<a class="arrow-up" href="#" id="ToTop" aria-label="Scroll to top">
   <svg width="25" height="25">
     <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-arrow-up2"></use>
   </svg>
 </a>
-<a class="arrow-up arrow-up-two" href="#footer" id="OnBottom">
+<a class="arrow-up arrow-up-two" href="#footer" id="OnBottom" aria-label="Scroll to footer">
   <svg width="25" height="25">
     <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-arrow-down2"></use>
   </svg>
