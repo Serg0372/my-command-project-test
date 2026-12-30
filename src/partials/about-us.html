@@ -1,7 +1,11 @@
-<section class="section about-us" id="about-us">
+<section
+  class="section about-us"
+  id="about-us"
+  aria-labelledby="about-us-title"
+>
   <div class="container about-container">
     <div class="about-us-container">
-      <h2 class="about-us-title">About Us</h2>
+      <h2 class="about-us-title" id="about-us-title">About Us</h2>
 
       <ul class="about-us-list">
         <li class="about-us-list-item">
@@ -18,7 +22,7 @@
             from classic to modern, corresponding to the latest fashion trends.
             Our embroidery is made using natural fabrics and is embroidered by
             highly qualified craftsmen who convey the beauty of Ukrainian
-            culture in every detail.We believe that vyshyvanka is not just
+            culture in every detail. We believe that vyshyvanka is not just
             clothing, but a symbol of national pride, the heritage of our
             ancestors and a way of expressing one's individuality. Each
             embroidery from "Vyshyvanka Vibes" has its own unique history and
@@ -31,21 +35,21 @@
       <picture>
         <source
           srcset="
-            /img/about/desk-about-img.jpg,
+            /img/about/desk-about-img.jpg    1x,
             /img/about/desk-about-img@2x.jpg 2x
           "
           media="(min-width: 1158px)"
         />
         <source
           srcset="
-            /img/about/tab-about-img.jpg,
+            /img/about/tab-about-img.jpg    1x,
             /img/about/tab-about-img@2x.jpg 2x
           "
           media="(min-width: 768px)"
         />
         <source
           srcset="
-            /img/about/mob-about-img.jpg,
+            /img/about/mob-about-img.jpg    1x,
             /img/about/mob-about-img@2x.jpg 2x
           "
           media="(max-width: 767px)"
@@ -53,7 +57,8 @@
         <img
           class="about-img"
           src="/img/about/desk-about-img.jpg"
-          alt="Unique blouse"
+          alt="Craftsman detailing an embroidered Ukrainian vyshyvanka"
+          loading="lazy"
         />
       </picture>
     </div>

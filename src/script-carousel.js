@@ -1,19 +1,65 @@
-let currentIndex = 0;
-const carouselTrack = document.querySelector('.carousel-track');
-const totalItems = document.querySelectorAll('.carousel-item').length;
+(() => {
+  const carousel = document.querySelector('.carousel');
+  const carouselTrack = document.querySelector('.carousel-track');
+  const items = document.querySelectorAll('.carousel-item');
+  const totalItems = items.length;
 
-function updateCarousel() {
-  const width = document.querySelector('.carousel').offsetWidth;
-  carouselTrack.style.transform = `translateX(-${currentIndex * width}px)`;
-}
+  let currentIndex = 0;
+  let intervalId = null;
+  const intervalMs = 2500;
 
-function nextSlide() {
-  currentIndex = (currentIndex + 1) % totalItems;
-  updateCarousel();
-}
+  const updateCarousel = () => {
+    if (!carousel || !carouselTrack || totalItems === 0) return;
 
-setInterval(nextSlide, 2500);
+    const width = carousel.clientWidth || carousel.offsetWidth;
+    carouselTrack.style.transform = `translateX(-${currentIndex * width}px)`;
+  };
 
-function toggleFavorite(element) {
-  element.classList.toggle('active');
-}
+  const nextSlide = () => {
+    if (totalItems === 0) return;
+    currentIndex = (currentIndex + 1) % totalItems;
+    updateCarousel();
+  };
+
+  const startAutoplay = () => {
+    if (totalItems <= 1 || intervalId !== null) return;
+    intervalId = window.setInterval(nextSlide, intervalMs);
+  };
+
+  const stopAutoplay = () => {
+    if (intervalId === null) return;
+    window.clearInterval(intervalId);
+    intervalId = null;
+  };
+
+  if (carousel && carouselTrack && totalItems > 0) {
+    updateCarousel();
+    startAutoplay();
+
+    carousel.addEventListener('mouseenter', stopAutoplay);
+    carousel.addEventListener('mouseleave', startAutoplay);
+    carousel.addEventListener('focusin', stopAutoplay);
+    carousel.addEventListener('focusout', e => {
+      if (!carousel.contains(e.relatedTarget)) {
+        startAutoplay();
+      }
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        stopAutoplay();
+      } else {
+        startAutoplay();
+      }
+    });
+
+    window.addEventListener('resize', updateCarousel, { passive: true });
+  }
+
+  window.toggleFavorite = element => {
+    if (!element) return;
+
+    const isActive = element.classList.toggle('active');
+    element.setAttribute('aria-pressed', String(isActive));
+  };
+})();

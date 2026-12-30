@@ -1,27 +1,37 @@
 <header class="header">
   <div class="container header-container">
-    <nav class="header-nav">
-      <a href="./index.html" aria-label="Vyshyvanka Vibes home">
-  <img
-    class="header-img"
-    src="./img/logo.svg"
-    alt="ornament"
-    width="44"
-    height="40"
-  />
-</a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a
+        href="./index.html"
+        class="header-logo"
+        aria-label="Vyshyvanka Vibes home"
+      >
+        <img
+          class="header-img"
+          src="./img/logo.svg"
+          alt="Vyshyvanka Vibes emblem"
+          width="44"
+          height="40"
+        />
+      </a>
       <ul class="header-list">
         <li class="header-item">
-          <a href="#about-us" class="header-link">ABOUT US</a>
+          <a href="#about-us" class="header-link nav-list-link">ABOUT US</a>
         </li>
         <li class="header-item">
-          <a href="#our-collection" class="header-link">OUR COLLECTION</a>
+          <a href="#our-collection" class="header-link nav-list-link"
+            >OUR COLLECTION</a
+          >
         </li>
         <li class="header-item">
-          <a href="#customer-order" class="header-link">CUSTOMER ORDER</a>
+          <a href="#customer-order" class="header-link nav-list-link"
+            >CUSTOMER ORDER</a
+          >
         </li>
         <li class="header-item">
-          <a href="#testimonials" class="header-link">TESTIMONIALS</a>
+          <a href="#testimonials" class="header-link nav-list-link"
+            >TESTIMONIALS</a
+          >
         </li>
       </ul>
     </nav>
@@ -31,14 +41,22 @@
           >+380 (68) 443-94-26</a
         >
       </address>
-      <ul class="header-social-list">
+      <ul class="header-social-list" aria-label="Social media">
         <li class="header-social-item">
           <a
             href="https://www.facebook.com/goITclub/"
             class="header-social-link"
-           aria-label="Facebook">
-            <svg class="header-social-icon" width="28" height="28">
-              <use href="/img/icons.svg#icon-facebook"></use>
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+          >
+            <svg
+              class="header-social-icon"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            >
+              <use href="./img/icons.svg#icon-facebook"></use>
             </svg>
           </a>
         </li>
@@ -46,23 +64,53 @@
           <a
             href="https://www.instagram.com/goitclub/"
             class="header-social-link"
-           aria-label="Instagram">
-            <svg class="header-social-icon" width="28" height="28">
-              <use href="/img/icons.svg#icon-instagram"></use>
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <svg
+              class="header-social-icon"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            >
+              <use href="./img/icons.svg#icon-instagram"></use>
             </svg>
           </a>
         </li>
         <li class="header-social-item">
-          <a href="https://www.youtube.com/c/GoIT" class="header-social-link" aria-label="YouTube">
-            <svg class="header-social-icon" width="28" height="28">
-              <use href="/img/icons.svg#icon-youtube"></use>
+          <a
+            href="https://www.youtube.com/c/GoIT"
+            class="header-social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <svg
+              class="header-social-icon"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            >
+              <use href="./img/icons.svg#icon-youtube"></use>
             </svg>
           </a>
         </li>
       </ul>
-      <button class="header-btn-burger" type="button" aria-label="Open mobile menu" open-modal>
-        <svg class="header-icon-burger" width="36" height="24">
-          <use href="/img/icons.svg#icon-burger"></use>
+      <button
+        class="header-btn-burger"
+        type="button"
+        aria-label="Open mobile menu"
+        aria-expanded="false"
+        open-modal
+      >
+        <svg
+          class="header-icon-burger"
+          width="36"
+          height="24"
+          aria-hidden="true"
+        >
+          <use href="./img/icons.svg#icon-burger"></use>
         </svg>
       </button>
     </div>

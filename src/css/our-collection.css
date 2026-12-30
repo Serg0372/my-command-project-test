@@ -20,11 +20,11 @@
   color: #fcf9f9;
   text-align: center;
   margin-bottom: 40px;
-  transition: 550ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.section:hover .collection-title,
-.section:focus .collection-title {
+.our-collection:hover .collection-title,
+.our-collection:focus-within .collection-title {
   color: #ecd979;
 }
 
@@ -33,13 +33,13 @@
 }
 
 .collection-item:hover .collection-price,
-.collection-item:focus .collection-price {
+.collection-item:focus-within .collection-price {
   color: #ecd979;
   font-size: 18px;
 }
 
 .collection-item:hover .collection-model-text,
-.collection-item:focus .collection-model-text {
+.collection-item:focus-within .collection-model-text {
   color: #ecd979;
 }
 
@@ -52,16 +52,31 @@
 .card-back {
   position: absolute;
   top: 100%;
+  left: 0;
   width: 100%;
   height: 100%;
-  transition: 0.5s;
+  transition: top 0.5s ease;
   background-color: #fcf9f9;
   color: #1c2225;
-  overflow: auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(28, 34, 37, 0.45) transparent;
   opacity: 0.9;
   padding: 15px;
   font-weight: 400;
   font-size: 16px;
+  box-sizing: border-box;
+}
+
+.card-back::-webkit-scrollbar {
+  width: 5px;
+}
+
+.card-back::-webkit-scrollbar-thumb {
+  background-color: rgba(28, 34, 37, 0.4);
+  border-radius: 999px;
 }
 
 .card-back p {
@@ -110,20 +125,36 @@
   font-size: 16px;
   letter-spacing: -0.02em;
   color: #1c2225;
-  transition: all 450ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: background-color 450ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .collection-order-form-button button:hover,
-.collection-order-form-button button:focus,
+.collection-order-form-button button:focus-visible,
 .collection-order-form-button a:hover,
-.collection-order-form-button a:focus {
+.collection-order-form-button a:focus-visible {
   background-color: #ecd979;
 }
 
+/* Мобільна і планшетна адаптація саме для скролу/вмісту шторки */
+@media screen and (max-width: 1279px) {
+  .card-back {
+    padding: 12px;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  .collection-item:hover .card-back,
+  .collection-item:focus-within .card-back {
+    top: 35%;
+    height: 65%;
+    transition: top 950ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
 .collection-item:hover .card-back,
-.collection-item:focus .card-back {
+.collection-item:focus-within .card-back {
   top: 60%;
-  transition: 950ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: top 950ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .collection-menu {
@@ -135,7 +166,8 @@
 
 .collection-model-text,
 .collection-price {
-  transition: all 550ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1),
+    font-size 550ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .collection-model-text {
@@ -145,7 +177,6 @@
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: #fcf9f9;
-  transition: 550ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .collection-product {
@@ -158,8 +189,11 @@
   right: 10px;
   width: 24px;
   height: 24px;
+  padding: 0;
+  border: none;
+  background-color: transparent;
   cursor: pointer;
-  transition: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform 350ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .favorite-icon svg {
@@ -168,7 +202,7 @@
 }
 
 .favorite-icon:hover svg,
-.favorite-icon:focus svg {
+.favorite-icon:focus-visible svg {
   fill: #ecd979;
 }
 
@@ -178,8 +212,11 @@
   right: 10px;
   width: 24px;
   height: 24px;
+  padding: 0;
+  border: none;
+  background-color: transparent;
   cursor: pointer;
-  transition: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform 350ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .backet-icon svg {
@@ -188,12 +225,12 @@
 }
 
 .backet-icon:hover svg,
-.backet-icon:focus svg {
+.backet-icon:focus-visible svg {
   fill: #ecd979;
 }
 
 @media screen and (min-resolution: 192dpi) and (min-width: 320px) {
-  .footer-container {
+  .our-collection {
     background-image: url(/img/ornaments/yellow-ornament@2x.png);
   }
 }

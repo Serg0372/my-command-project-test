@@ -5,13 +5,14 @@
     background-size: 459px;
     background-position: -108% 104%;
 }
-.about-section-text{
+
+.about-section-text {
     transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-
-.about-section-text:hover,
-.about-section-text:focus {
+.about-us:hover .about-section-text,
+.about-container:hover .about-section-text,
+.about-us:focus-within .about-section-text {
     color: #fcf9f9;
 }
 
@@ -29,15 +30,12 @@
     color: #fcf9f9;
     cursor: default;
     transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
-    }
-    
-           .section:hover .about-us-title,
-           .section:focus .about-us-title {
-        color: #ecd979;
-    }
+}
 
-
-
+.about-us:hover .about-us-title,
+.about-us:focus-within .about-us-title {
+    color: #ecd979;
+}
 
 .about-us-list {
     display: flex;
@@ -62,8 +60,6 @@
     .about-us-title {
         font-size: 44px;
         line-height: 1.45;
-        
-
     }
 
     .about-us {
@@ -88,13 +84,14 @@
 }
 
 @media screen and (min-width: 1280px) {
-            .about-container {
-            display: flex;
-            gap: 50px;
-        }
-                .about-us-container {
-                    margin: auto 0;
-                }
+    .about-container {
+        display: flex;
+        gap: 50px;
+    }
+
+    .about-us-container {
+        margin: auto 0;
+    }
 
     .about-us {
         padding-top: 75px;

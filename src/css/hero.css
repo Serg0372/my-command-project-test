@@ -4,11 +4,8 @@
 }
 
 .hero {
-  /* padding-top: 44px; */
-  /* margin-top: 72px; */
   position: relative;
 }
-
 
 .hero-star {
   position: relative;
@@ -23,20 +20,19 @@
   margin: 0 0 20px 0;
   max-width: 335px;
   cursor: default;
-transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.hero-title:hover,
-.hero-title:focus {
+.hero:hover .hero-title {
   color: #ecd979;
 }
 
 .hero-title-span {
   color: #ecd979;
-transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
 }
-.hero-title:hover .hero-title-span,
-.hero-title:hover .hero-title-span {
+
+.hero:hover .hero-title-span {
   color: #fcf9f9;
 }
 
@@ -59,12 +55,13 @@ transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
   margin-left: 90px;
   margin-right: auto;
   gap: 10px;
-  transition: border-color 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: border-color 350ms cubic-bezier(0.4, 0, 0.2, 1),
+    color 350ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .hero-link:hover,
-.hero-link:focus {
-  border: 1px solid #ecd979;
+.hero-link:focus-visible {
+  border-color: #ecd979;
   color: #ecd979;
 }
 
@@ -74,7 +71,7 @@ transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .hero-link:hover .hero-link-icon,
-.hero-link:focus .hero-link-icon{
+.hero-link:focus-visible .hero-link-icon {
   transform: rotate(30deg);
 }
 
@@ -82,8 +79,6 @@ transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
   width: 335px;
   overflow: hidden;
   border: 10px solid transparent;
-  /* border-radius: 10px; */
-  /* position: relative; */
 }
 
 .carousel {
@@ -121,10 +116,9 @@ transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
     max-width: 549px;
   }
 
-    .carousel-container {
-      width: 413px;
-      
-    }
+  .carousel-container {
+    width: 413px;
+  }
 
   .hero-group {
     position: absolute;
@@ -140,6 +134,7 @@ transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
 
   .hero-group-icon {
     fill: #ecd979;
+    animation: rotate 10s linear infinite;
   }
 
   .hero-group-text {
@@ -151,11 +146,12 @@ transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
     letter-spacing: -0.04em;
     transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
   }
-.hero-group:hover .hero-group-text,
-.hero-group:focus .hero-group-text{
-    color: #fcf9f9;
-}
 
+  .hero:hover .hero-group-text,
+  .hero-group:hover .hero-group-text,
+  .hero-group:focus-within .hero-group-text {
+    color: #fcf9f9;
+  }
 
   .hero-link {
     margin-left: 173px;
@@ -171,20 +167,15 @@ transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
     letter-spacing: -0.04em;
   }
 
-     .hero-group-icon {
-       /* font-size: 3em; */
-       animation: rotate 10s linear infinite;
-     }
-  
-     @keyframes rotate {
-       from {
-         transform: rotate(0deg);
-       }
-  
-       to {
-         transform: rotate(360deg);
-       }
-     }
+  @keyframes rotate {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
 }
 
 /* ========================================================= Deks ======================================================= */
@@ -201,15 +192,13 @@ transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
     font-weight: 400;
     line-height: 1.18;
     letter-spacing: -0.03em;
-    margin: 0 0 40px 0;
+    margin: 95px 0 40px 0;
     max-width: 518px;
-    margin-top: 95px;
   }
 
- .carousel-container {
-   width: 392px;
-
- }
+  .carousel-container {
+    width: 392px;
+  }
 
   .hero-link {
     margin-left: 173px;
@@ -247,6 +236,4 @@ transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
     line-height: normal;
     letter-spacing: -0.04em;
   }
-
-   
 }

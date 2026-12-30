@@ -1,7 +1,7 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -18,17 +18,30 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-<link rel="preload" as="style" href="https://unpkg.com/aos@2.3.1/dist/aos.css" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript><link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" /></noscript>
+    <link
+      rel="preload"
+      as="style"
+      href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+    />
+    <noscript>
+      <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    </noscript>
     <link rel="stylesheet" href="./css/styles.css" />
     <title>Vyshyvanka Vibes</title>
-    <meta name="description" content="Vyshyvanka Vibes — traditional Ukrainian embroidered shirts, collections, and custom orders." />
+    <meta
+      name="description"
+      content="Vyshyvanka Vibes — traditional Ukrainian embroidered shirts, collections, and custom orders."
+    />
   </head>
   <body>
     <load src="partials/header.html" />
 
-    <main>
-          <load src="partials/video-hero.html" />
+    <main id="main-content">
+      <load src="partials/video-hero.html" />
       <load src="partials/hero.html" />
       <load src="partials/about-us.html" />
       <load src="partials/our-collection.html" />
@@ -39,10 +52,8 @@
     <load src="partials/footer.html" />
     <load src="partials/burger-menu.html" />
     <load src="partials/button-up-down.html" />
-    
+
     <script type="module" src="./main.js"></script>
-    <script type="module" src="./script.js"></script>
-    <script type="module" src="./script-prise.js"></script>
     <script type="module" src="./script-carousel.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>

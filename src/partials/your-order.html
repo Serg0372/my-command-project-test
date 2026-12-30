@@ -1,38 +1,56 @@
-<section class="section">
+<section class="section your-order-section" aria-labelledby="order-subtitle">
   <div class="order-section">
-    <div class="order-img-girl"></div>
+    <div
+      class="order-img-girl"
+      role="img"
+      aria-label="Decorative banner of a woman in an embroidered shirt"
+    ></div>
     <div class="container">
       <div class="order-form-desc">
         <div class="order-form-box" id="customer-order">
-          <h2 class="order-subtitle">
+          <h2 class="order-subtitle" id="order-subtitle">
             <span class="order-orange-word">Your order</span> is our priority:
             Personalized approach and quality of service
           </h2>
 
-          <form class="order-forms">
+          <form class="order-forms" aria-label="Custom order form">
             <div class="order-form-input-box">
+              <label class="order-form-label" for="order-user-name"
+                >Full name</label
+              >
               <input
+                id="order-user-name"
                 class="order-form-input"
                 type="text"
                 name="user-name"
-                pattern="[a-zA-ZА-Яа-яїЇіІєЄ'Ґґ]+"
+                pattern="[a-zA-ZА-Яа-яїЇіІєЄ'Ґґ\s-]+"
                 placeholder="Enter your full name"
+                autocomplete="name"
                 required
               />
             </div>
 
             <div class="order-form-input-box">
+              <label class="order-form-label" for="order-user-email"
+                >Email</label
+              >
               <input
+                id="order-user-email"
                 class="order-form-input"
                 type="email"
                 name="user-email"
                 placeholder="Enter your email"
+                autocomplete="email"
                 required
               />
             </div>
 
             <div class="order-form-wrapper-comment">
+              <label class="order-form-label" for="order-user-comment"
+                >Comments</label
+              >
               <textarea
+                id="order-user-comment"
                 class="order-form-input order-form-comment"
                 name="user-comment"
                 placeholder="Comments"
@@ -41,12 +59,8 @@
             </div>
 
             <button class="order-form-button" type="submit">
-              Send<svg
-                class="order-icon"
-                width="24"
-                height="20"
-                aria-label="icon-arrow"
-              >
+              Send
+              <svg class="order-icon" width="24" height="20" aria-hidden="true">
                 <use href="/img/icons.svg#icon-arrow"></use>
               </svg>
             </button>
@@ -73,7 +87,8 @@
             <img
               class="orders-img"
               src="/img/order/desk-order.jpg"
-              alt="Ukrainiane woman shirt"
+              alt="Ukrainian woman wearing an embroidered vyshyvanka"
+              loading="lazy"
             />
           </picture>
         </div>

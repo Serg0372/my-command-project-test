@@ -1,4 +1,4 @@
-/**
+/*
   |============================
   | include css partials with
   | default @import url()
@@ -16,30 +16,13 @@
 @import url('./burger-menu.css');
 @import url('./button-up-down.css');
 
-
-/* :root {
-  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
-  font-size: 16px;
-  line-height: 24px;
-  font-weight: 400;
-
-  color: #242424;
-  background-color: rgba(255, 255, 255, 0.87);
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  -webkit-text-size-adjust: 100%;
-} */
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   font-family: 'Manrope', sans-serif;
   font-optical-sizing: auto;
-  font-weight: weight;
+  font-weight: 400;
   font-style: normal;
 }
- html {
-   scroll-behavior: smooth;
-   /* overflow: scroll; */
- }

@@ -11,14 +11,10 @@
   transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-
-
-        .section:hover .testimonials-title,
-        .section:focus .testimonials-title {
-          color: #ecd979;
-        }
-
-
+.testimonials-section:hover .testimonials-title,
+.testimonials-section:focus-within .testimonials-title {
+  color: #ecd979;
+}
 
 .testimonials-subtitle {
   font-weight: 600;
@@ -32,10 +28,9 @@
 }
 
 .testimonials-list-box:hover .testimonials-subtitle,
-.testimonials-list-box:focus .testimonials-subtitle{
+.testimonials-list-box:focus-within .testimonials-subtitle {
   color: #ecd979;
 }
-
 
 .testimonials-text {
   font-weight: 400;
@@ -43,27 +38,34 @@
   text-align: center;
   color: inherit;
   margin-top: 8px;
+  flex: 1;
   cursor: default;
   transition: color 550ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .testimonials-list-box:hover .testimonials-text,
-.testimonials-list-box:focus .testimonials-text {
+.testimonials-list-box:focus-within .testimonials-text {
   color: #fcf9f9;
 }
 
+.testimonials-item {
+  display: flex;
+}
 
 .testimonials-list-box {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
   box-shadow: 0 2px 32px 4px rgba(18, 20, 23, 0.02);
   border: 1px solid rgba(252, 249, 249, 0.1);
   border-radius: 4px;
-  padding: 0px 18px 18px 18px;
+  padding: 0 18px 18px;
   position: relative;
   margin-top: 64px;
 }
 
 .testimonials-foto {
-  border-radius: 100%;
+  border-radius: 50%;
   box-shadow: 0 1px 4px 0 rgba(16, 24, 40, 0.06);
   width: 64px;
   height: 64px;
@@ -81,13 +83,11 @@
   .testimonials-item:not(:first-child) {
     display: none;
   }
-
 }
 
 /* === Testimonials Tablet === */
 
 @media screen and (min-width: 768px) {
-  
   .testimonials-title {
     font-size: 44px;
     line-height: 1.45;
@@ -97,7 +97,7 @@
     font-size: 16px;
   }
 
-    .testimonials-list {
+  .testimonials-list {
     display: flex;
     text-align: center;
     gap: 32px;
@@ -106,31 +106,24 @@
   .testimonials-item {
     width: calc((100% - 32px) / 2);
   }
-
-  /* 1 Варіант з закритими відгуками */
-  @media screen and (max-width: 1279px) {
-    .testimonials-item:last-child {
-      display: none;
-    }
-  }
 }
 
-
+@media screen and (min-width: 768px) and (max-width: 1279px) {
+  .testimonials-item:last-child {
+    display: none;
+  }
+}
 
 /* === Testimonials desktop 1280px === */
 
-@media (min-width: 1280px) {
-   
+@media screen and (min-width: 1280px) {
   .testimonials-list {
-      display: flex;
-      text-align: center;
-      gap: 26px;
+    display: flex;
+    text-align: center;
+    gap: 26px;
   }
 
   .testimonials-item {
-      width: calc((100% - 2*26px) / 3);
+    width: calc((100% - 2 * 26px) / 3);
   }
-
 }
-
-
