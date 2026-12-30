@@ -4,7 +4,8 @@
 
 - **Live Demo:** https://serg0372.github.io/my-command-project-test/
 - **Repository:** https://github.com/Serg0372/my-command-project-test
-- **Figma:** Макет сайту Vyshyvanka Vibes
+- **Figma:** [Vyshyvanka Vibes — Design Layout](https://www.figma.com/design/sEOuBSPr8l7UyOPgdtCP76/04-Vyshyvanka-Vibes--Copy-?node-id=15092-1297&t=xuJ8rbAZPRo1spGf-0)
+
 
 ## 📊 Результати аудиту (PageSpeed Insights)
 
