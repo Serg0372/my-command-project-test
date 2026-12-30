@@ -1,7 +1,7 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <link rel="icon" type="image/svg+xml" href="/my-command-project-test/favicon.svg" />
@@ -18,39 +18,62 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-<link rel="preload" as="style" href="https://unpkg.com/aos@2.3.1/dist/aos.css" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript><link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" /></noscript>
+    <link
+      rel="preload"
+      as="style"
+      href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+    />
+    <noscript>
+      <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    </noscript>
     
     <title>Vyshyvanka Vibes</title>
-    <meta name="description" content="Vyshyvanka Vibes — traditional Ukrainian embroidered shirts, collections, and custom orders." />
+    <meta
+      name="description"
+      content="Vyshyvanka Vibes — traditional Ukrainian embroidered shirts, collections, and custom orders."
+    />
     <script type="module" crossorigin src="/my-command-project-test/commonHelpers.js"></script>
-    <link rel="stylesheet" href="/my-command-project-test/assets/index-bc10681a.css">
+    <link rel="stylesheet" href="/my-command-project-test/assets/index-beb48d73.css">
   </head>
   <body>
     <header class="header">
   <div class="container header-container">
-    <nav class="header-nav">
-      <a href="./index.html" aria-label="Vyshyvanka Vibes home">
-  <img
-    class="header-img"
-    src="/my-command-project-test/assets/logo-b56664e2.svg"
-    alt="ornament"
-    width="44"
-    height="40"
-  />
-</a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a
+        href="./index.html"
+        class="header-logo"
+        aria-label="Vyshyvanka Vibes home"
+      >
+        <img
+          class="header-img"
+          src="/my-command-project-test/assets/logo-b56664e2.svg"
+          alt="Vyshyvanka Vibes emblem"
+          width="44"
+          height="40"
+        />
+      </a>
       <ul class="header-list">
         <li class="header-item">
-          <a href="#about-us" class="header-link">ABOUT US</a>
+          <a href="#about-us" class="header-link nav-list-link">ABOUT US</a>
         </li>
         <li class="header-item">
-          <a href="#our-collection" class="header-link">OUR COLLECTION</a>
+          <a href="#our-collection" class="header-link nav-list-link"
+            >OUR COLLECTION</a
+          >
         </li>
         <li class="header-item">
-          <a href="#customer-order" class="header-link">CUSTOMER ORDER</a>
+          <a href="#customer-order" class="header-link nav-list-link"
+            >CUSTOMER ORDER</a
+          >
         </li>
         <li class="header-item">
-          <a href="#testimonials" class="header-link">TESTIMONIALS</a>
+          <a href="#testimonials" class="header-link nav-list-link"
+            >TESTIMONIALS</a
+          >
         </li>
       </ul>
     </nav>
@@ -60,13 +83,21 @@
           >+380 (68) 443-94-26</a
         >
       </address>
-      <ul class="header-social-list">
+      <ul class="header-social-list" aria-label="Social media">
         <li class="header-social-item">
           <a
             href="https://www.facebook.com/goITclub/"
             class="header-social-link"
-           aria-label="Facebook">
-            <svg class="header-social-icon" width="28" height="28">
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+          >
+            <svg
+              class="header-social-icon"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            >
               <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-facebook"></use>
             </svg>
           </a>
@@ -75,22 +106,52 @@
           <a
             href="https://www.instagram.com/goitclub/"
             class="header-social-link"
-           aria-label="Instagram">
-            <svg class="header-social-icon" width="28" height="28">
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <svg
+              class="header-social-icon"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            >
               <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-instagram"></use>
             </svg>
           </a>
         </li>
         <li class="header-social-item">
-          <a href="https://www.youtube.com/c/GoIT" class="header-social-link" aria-label="YouTube">
-            <svg class="header-social-icon" width="28" height="28">
+          <a
+            href="https://www.youtube.com/c/GoIT"
+            class="header-social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <svg
+              class="header-social-icon"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            >
               <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-youtube"></use>
             </svg>
           </a>
         </li>
       </ul>
-      <button class="header-btn-burger" type="button" aria-label="Open mobile menu" open-modal>
-        <svg class="header-icon-burger" width="36" height="24">
+      <button
+        class="header-btn-burger"
+        type="button"
+        aria-label="Open mobile menu"
+        aria-expanded="false"
+        open-modal
+      >
+        <svg
+          class="header-icon-burger"
+          width="36"
+          height="24"
+          aria-hidden="true"
+        >
           <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-burger"></use>
         </svg>
       </button>
@@ -99,17 +160,27 @@
 </header>
 
 
-    <main>
-          <section class="section hero-video-section">
+    <main id="main-content">
+      <section
+  class="section hero-video-section"
+  aria-label="Vyshyvanka video showcase"
+>
   <div class="container">
-    <video autoplay muted loop class="hero-video">
+    <video
+      class="hero-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      aria-label="Showcase video of traditional Ukrainian embroidered shirts"
+    >
       <source src="/my-command-project-test/assets/vishivanka-77fc36b1.mp4" type="video/mp4" />
     </video>
   </div>
 </section>
 
-
-      <section class="section hero">
+      <section class="section hero" aria-label="Hero">
   <div class="container hero-star">
     <div class="hero-block">
       <div class="hero-block-title-and-button">
@@ -126,137 +197,150 @@
         </div>
         <a class="hero-link" href="#customer-order">
           Order
-          <svg
-            class="hero-link-icon"
-            width="24"
-            height="20"
-            aria-label="icon-arrow"
-          >
+          <svg class="hero-link-icon" width="24" height="20" aria-hidden="true">
             <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-arrow"></use>
           </svg>
         </a>
       </div>
-        <div class="carousel-container">
+      <div class="carousel-container" aria-label="Embroidered shirts gallery">
         <div class="carousel">
-            <div class="carousel-track">
-                <div class="carousel-item">
-                    <picture>
-                        <source
-              srcset="/my-command-project-test/assets/mob-hero-white-90248723.jpg 1x, /my-command-project-test/assets/mob-hero-white@2x-8fb2e45e.jpg 2x"
-              media="(min-width: 1158px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/tab-hero-white-f4c8194b.jpg 1x, /my-command-project-test/assets/tab-hero-white@2x-f9d9e063.jpg 2x"
-              media="(min-width: 768px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/desk-hero-white-a7d3cb6e.jpg 1x, /my-command-project-test/assets/desk-hero-white@2x-930956d8.jpg 2x"
-              media="(max-width: 767px)"
-            />
-            <img src="/my-command-project-test/assets/mob-hero-white-90248723.jpg" alt="Girl in blouse"  fetchpriority="high" />
-          </picture>
-                </div>
-                <div class="carousel-item">
-                    <picture>
-                        <source
-              srcset="/my-command-project-test/assets/mob-hero-black-6819e3c2.jpg 1x, /my-command-project-test/assets/mob-hero-black@2x-96dd66a5.jpg 2x"
-              media="(min-width: 1158px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/tab-hero-black-32b27c44.jpg 1x, /my-command-project-test/assets/tab-hero-black@2x-1220183a.jpg 2x"
-              media="(min-width: 768px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/desk-hero-black-ea785fd5.jpg 1x, /my-command-project-test/assets/desk-hero-black@2x-b5588a86.jpg 2x"
-              media="(max-width: 767px)"
-            />
-            <img src="/my-command-project-test/assets/mob-hero-black-6819e3c2.jpg" alt="Girl in blouse" />
-          </picture>
-                </div>
-                <div class="carousel-item">
-                    <picture>
-                        <source
-              srcset="/my-command-project-test/assets/mob-hero-blue-21fbd7e5.jpg 1x, /my-command-project-test/assets/mob-hero-blue@2x-1d298e14.jpg 2x"
-              media="(min-width: 1158px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/tab-hero-blue-2b3bad0c.jpg 1x, /my-command-project-test/assets/tab-hero-blue@2x-d89ff220.jpg 2x"
-              media="(min-width: 768px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/desk-hero-blue-f2b399df.jpg 1x, /my-command-project-test/assets/desk-hero-blue@2x-65cc3a49.jpg 2x"
-              media="(max-width: 767px)"
-            />
-            <img src="/my-command-project-test/assets/mob-hero-blue-21fbd7e5.jpg" alt="Girl in blouse" />
-          </picture>
-                </div>
-                <div class="carousel-item">
-                    <picture>
-                        <source
-              srcset="/my-command-project-test/assets/mob-hero-brown-08689847.jpg 1x, /my-command-project-test/assets/mob-hero-brown@2x-9d66209d.jpg 2x"
-              media="(min-width: 1158px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/tab-hero-brown-1bddc50d.jpg 1x, /my-command-project-test/assets/tab-hero-brown@2x-3d094ea1.jpg 2x"
-              media="(min-width: 768px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/desk-hero-brown-cf68d84d.jpg 1x, /my-command-project-test/assets/desk-hero-brown@2x-342bf0c8.jpg 2x"
-              media="(max-width: 767px)"
-            />
-            <img src="/my-command-project-test/assets/mob-hero-brown-08689847.jpg" alt="Girl in blouse" />
-          </picture>
-                </div>
-                <div class="carousel-item">
-                    <picture>
-                        <source
-              srcset="/my-command-project-test/assets/mob-hero-white-blue-579399f9.jpg 1x, /my-command-project-test/assets/mob-hero-white-blue@2x-f6dfed75.jpg 2x"
-              media="(min-width: 1158px)"
-            />
-            <source
-              srcset="
-                /img/hero/tab/tab-hero-white-blue.jpg     1x,
-                /img/hero/tab/tab-hero-white-blue@2x.jpg 2x
-              "
-              media="(min-width: 768px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/desk-hero-white-blue-9b483e4c.jpg 1x, /my-command-project-test/assets/desk-hero-white-blue@2x-a736a2c4.jpg 2x"
-              media="(max-width: 767px)"
-            />
-            <img
-              src="/my-command-project-test/assets/mob-hero-white-blue-579399f9.jpg"
-              alt="Girl in blouse"
-            />
-          </picture>
-                </div>
-                <div class="carousel-item">
-                    <picture>
-                        <source
-              srcset="/my-command-project-test/assets/mob-hero-green-750d0dc8.jpg 1x, /my-command-project-test/assets/mob-hero-green@2x-dbeac417.jpg 2x"
-              media="(min-width: 1158px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/tab-hero-green-b1768a95.jpg 1x, /my-command-project-test/assets/tab-hero-green@2x-ab2ea3ed.jpg 2x"
-              media="(min-width: 768px)"
-            />
-            <source
-              srcset="/my-command-project-test/assets/desk-hero-green-f65c4e27.jpg 1x, /my-command-project-test/assets/desk-hero-green@2x-c3c2e8bf.jpg 2x"
-              media="(max-width: 767px)"
-            />
-            <img src="/my-command-project-test/assets/mob-hero-green-750d0dc8.jpg" alt="Girl in blouse" />
-          </picture>
+          <div class="carousel-track">
+            <div class="carousel-item">
+              <picture>
+                <source
+                  srcset="/my-command-project-test/assets/mob-hero-white-90248723.jpg 1x, /my-command-project-test/assets/mob-hero-white@2x-8fb2e45e.jpg 2x"
+                  media="(min-width: 1158px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/tab-hero-white-f4c8194b.jpg 1x, /my-command-project-test/assets/tab-hero-white@2x-f9d9e063.jpg 2x"
+                  media="(min-width: 768px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/desk-hero-white-a7d3cb6e.jpg 1x, /my-command-project-test/assets/desk-hero-white@2x-930956d8.jpg 2x"
+                  media="(max-width: 767px)"
+                />
+                <img
+                  src="/my-command-project-test/assets/mob-hero-white-90248723.jpg"
+                  alt="Model wearing a white embroidered Ukrainian vyshyvanka"
+                  fetchpriority="high"
+                />
+              </picture>
+            </div>
+            <div class="carousel-item">
+              <picture>
+                <source
+                  srcset="/my-command-project-test/assets/mob-hero-black-6819e3c2.jpg 1x, /my-command-project-test/assets/mob-hero-black@2x-96dd66a5.jpg 2x"
+                  media="(min-width: 1158px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/tab-hero-black-32b27c44.jpg 1x, /my-command-project-test/assets/tab-hero-black@2x-1220183a.jpg 2x"
+                  media="(min-width: 768px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/desk-hero-black-ea785fd5.jpg 1x, /my-command-project-test/assets/desk-hero-black@2x-b5588a86.jpg 2x"
+                  media="(max-width: 767px)"
+                />
+                <img
+                  src="/my-command-project-test/assets/mob-hero-black-6819e3c2.jpg"
+                  alt="Model wearing a black embroidered Ukrainian vyshyvanka"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <div class="carousel-item">
+              <picture>
+                <source
+                  srcset="/my-command-project-test/assets/mob-hero-blue-21fbd7e5.jpg 1x, /my-command-project-test/assets/mob-hero-blue@2x-1d298e14.jpg 2x"
+                  media="(min-width: 1158px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/tab-hero-blue-2b3bad0c.jpg 1x, /my-command-project-test/assets/tab-hero-blue@2x-d89ff220.jpg 2x"
+                  media="(min-width: 768px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/desk-hero-blue-f2b399df.jpg 1x, /my-command-project-test/assets/desk-hero-blue@2x-65cc3a49.jpg 2x"
+                  media="(max-width: 767px)"
+                />
+                <img
+                  src="/my-command-project-test/assets/mob-hero-blue-21fbd7e5.jpg"
+                  alt="Model wearing a blue embroidered Ukrainian vyshyvanka"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <div class="carousel-item">
+              <picture>
+                <source
+                  srcset="/my-command-project-test/assets/mob-hero-brown-08689847.jpg 1x, /my-command-project-test/assets/mob-hero-brown@2x-9d66209d.jpg 2x"
+                  media="(min-width: 1158px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/tab-hero-brown-1bddc50d.jpg 1x, /my-command-project-test/assets/tab-hero-brown@2x-3d094ea1.jpg 2x"
+                  media="(min-width: 768px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/desk-hero-brown-cf68d84d.jpg 1x, /my-command-project-test/assets/desk-hero-brown@2x-342bf0c8.jpg 2x"
+                  media="(max-width: 767px)"
+                />
+                <img
+                  src="/my-command-project-test/assets/mob-hero-brown-08689847.jpg"
+                  alt="Model wearing a brown embroidered Ukrainian vyshyvanka"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <div class="carousel-item">
+              <picture>
+                <source
+                  srcset="/my-command-project-test/assets/mob-hero-white-blue-579399f9.jpg 1x, /my-command-project-test/assets/mob-hero-white-blue@2x-f6dfed75.jpg 2x"
+                  media="(min-width: 1158px)"
+                />
+                <source
+                  srcset="
+                    /img/hero/tab/tab-hero-white-blue.jpg    1x,
+                    /img/hero/tab/tab-hero-white-blue@2x.jpg 2x
+                  "
+                  media="(min-width: 768px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/desk-hero-white-blue-9b483e4c.jpg 1x, /my-command-project-test/assets/desk-hero-white-blue@2x-a736a2c4.jpg 2x"
+                  media="(max-width: 767px)"
+                />
+                <img
+                  src="/my-command-project-test/assets/mob-hero-white-blue-579399f9.jpg"
+                  alt="Model wearing a white and blue embroidered vyshyvanka"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <div class="carousel-item">
+              <picture>
+                <source
+                  srcset="/my-command-project-test/assets/mob-hero-green-750d0dc8.jpg 1x, /my-command-project-test/assets/mob-hero-green@2x-dbeac417.jpg 2x"
+                  media="(min-width: 1158px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/tab-hero-green-b1768a95.jpg 1x, /my-command-project-test/assets/tab-hero-green@2x-ab2ea3ed.jpg 2x"
+                  media="(min-width: 768px)"
+                />
+                <source
+                  srcset="/my-command-project-test/assets/desk-hero-green-f65c4e27.jpg 1x, /my-command-project-test/assets/desk-hero-green@2x-c3c2e8bf.jpg 2x"
+                  media="(max-width: 767px)"
+                />
+                <img
+                  src="/my-command-project-test/assets/mob-hero-green-750d0dc8.jpg"
+                  alt="Model wearing a green embroidered Ukrainian vyshyvanka"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+          </div>
         </div>
       </div>
     </div>
 
     <div class="hero-group">
-      <svg
-        class="hero-group-icon"
-        width="52"
-        height="51"
-        aria-label="icon-star"
-      >
+      <svg class="hero-group-icon" width="52" height="51" aria-hidden="true">
         <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-star"></use>
       </svg>
       <p class="hero-group-text">all embroidery is made by hand</p>
@@ -264,11 +348,14 @@
   </div>
 </section>
 
-
-      <section class="section about-us" id="about-us">
+      <section
+  class="section about-us"
+  id="about-us"
+  aria-labelledby="about-us-title"
+>
   <div class="container about-container">
     <div class="about-us-container">
-      <h2 class="about-us-title">About Us</h2>
+      <h2 class="about-us-title" id="about-us-title">About Us</h2>
 
       <ul class="about-us-list">
         <li class="about-us-list-item">
@@ -285,7 +372,7 @@
             from classic to modern, corresponding to the latest fashion trends.
             Our embroidery is made using natural fabrics and is embroidered by
             highly qualified craftsmen who convey the beauty of Ukrainian
-            culture in every detail.We believe that vyshyvanka is not just
+            culture in every detail. We believe that vyshyvanka is not just
             clothing, but a symbol of national pride, the heritage of our
             ancestors and a way of expressing one's individuality. Each
             embroidery from "Vyshyvanka Vibes" has its own unique history and
@@ -297,30 +384,35 @@
     <div data-aos="fade-left" data-aos-duration="2000">
       <picture>
         <source
-          srcset="/my-command-project-test/assets/desk-about-img-2703f33e.jpg , /my-command-project-test/assets/desk-about-img@2x-f2ae1c1f.jpg 2x"
+          srcset="/my-command-project-test/assets/desk-about-img-2703f33e.jpg 1x, /my-command-project-test/assets/desk-about-img@2x-f2ae1c1f.jpg 2x"
           media="(min-width: 1158px)"
         />
         <source
-          srcset="/my-command-project-test/assets/tab-about-img-7bc11594.jpg , /my-command-project-test/assets/tab-about-img@2x-7ba7f563.jpg 2x"
+          srcset="/my-command-project-test/assets/tab-about-img-7bc11594.jpg 1x, /my-command-project-test/assets/tab-about-img@2x-7ba7f563.jpg 2x"
           media="(min-width: 768px)"
         />
         <source
-          srcset="/my-command-project-test/assets/mob-about-img-8418eca7.jpg , /my-command-project-test/assets/mob-about-img@2x-7d041fbc.jpg 2x"
+          srcset="/my-command-project-test/assets/mob-about-img-8418eca7.jpg 1x, /my-command-project-test/assets/mob-about-img@2x-7d041fbc.jpg 2x"
           media="(max-width: 767px)"
         />
         <img
           class="about-img"
           src="/my-command-project-test/assets/desk-about-img-2703f33e.jpg"
-          alt="Unique blouse"
+          alt="Craftsman detailing an embroidered Ukrainian vyshyvanka"
+          loading="lazy"
         />
       </picture>
     </div>
   </div>
 </section>
 
-      <section class="our-collection section" id="our-collection">
+      <section
+  class="our-collection section"
+  id="our-collection"
+  aria-labelledby="collection-title"
+>
   <div class="container">
-    <h2 class="collection-title">Our collection</h2>
+    <h2 class="collection-title" id="collection-title">Our collection</h2>
     <ul class="collection-menu">
       <li class="collection-item">
         <div class="card-box">
@@ -341,19 +433,28 @@
               <img
                 class="collection-model"
                 src="/my-command-project-test/assets/desk-collection-1-c69a2d2c.jpg"
-                alt="women's black long-sleeved blouse with colored embroidery"
+                alt="Women's black long-sleeved blouse with colored embroidery"
+                loading="lazy"
               />
             </picture>
-            <div class="favorite-icon">
-              <svg height="24" width="24">
+            <button
+              class="favorite-icon"
+              type="button"
+              aria-label="Add August Poltava blouse to favorites"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#inr-heart"></use>
               </svg>
-            </div>
-            <div class="backet-icon" id="backet-icon">
-              <svg height="24" width="24">
+            </button>
+            <button
+              class="backet-icon"
+              type="button"
+              aria-label="Add August Poltava blouse to cart"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#lnr-cart"></use>
               </svg>
-            </div>
+            </button>
           </div>
 
           <div class="card-back">
@@ -364,43 +465,10 @@
               comfort, making it a perfect addition to any wardrobe. Available
               in various sizes.
             </p>
-
-            <!-- <form class="collection-order-form-box">
-              <div class="collection-order-form">
-                <div class="collection-order-item">
-                  <label for="size">Size:</label>
-                  <select id="size">
-                    <option value="small">S</option>
-                    <option value="medium">M</option>
-                    <option value="large">L</option>
-                  </select>
-                </div>
-                <div class="collection-order-item">
-                  <label for="quantity">Quantity:</label>
-                  <input
-                    type="number"
-                    id="quantity"
-                    name="quantity"
-                    min="1"
-                    max="10"
-                    value="1"
-                    required
-                  />
-                </div>
-              </div>
-              <p class="total-price">
-                Total: UAH <span id="total-price">3300</span>
-              </p>
-
-              <div class="collection-order-form-button">
-                <a href="#our-collection">Continue Shopping</a>
-                <button type="submit">Buy Now</button>
-              </div>
-            </form>-->
           </div>
         </div>
-        <h3 class="collection-model-text">august poltava women's blouse</h3>
-        <p class="collection-price">UAH <span id="unit-price">3300</span></p>
+        <h3 class="collection-model-text">August Poltava women's blouse</h3>
+        <p class="collection-price">UAH <span data-unit-price>3300</span></p>
       </li>
 
       <li class="collection-item">
@@ -423,18 +491,27 @@
                 class="collection-model"
                 src="/my-command-project-test/assets/desk-collection-2-434bdb82.jpg"
                 alt="Women's beige long-sleeved blouse with embroidery"
+                loading="lazy"
               />
             </picture>
-            <div class="favorite-icon">
-              <svg height="24" width="24">
+            <button
+              class="favorite-icon"
+              type="button"
+              aria-label="Add Women's blouse Gorgany to favorites"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#inr-heart"></use>
               </svg>
-            </div>
-            <div class="backet-icon" id="backet-icon">
-              <svg height="24" width="24">
+            </button>
+            <button
+              class="backet-icon"
+              type="button"
+              aria-label="Add Women's blouse Gorgany to cart"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#lnr-cart"></use>
               </svg>
-            </div>
+            </button>
           </div>
 
           <div class="card-back">
@@ -445,43 +522,10 @@
               combines comfort and style effortlessly. Available in various
               sizes.
             </p>
-
-            <!--  <form class="collection-order-form-box">
-              <div class="collection-order-form">
-                <div class="collection-order-item">
-                  <label for="size">Size:</label>
-                  <select id="size">
-                    <option value="small">S</option>
-                    <option value="medium">M</option>
-                    <option value="large">L</option>
-                  </select>
-                </div>
-                <div class="collection-order-item">
-                  <label for="quantity">Quantity:</label>
-                  <input
-                    type="number"
-                    id="quantity"
-                    name="quantity"
-                    min="1"
-                    max="10"
-                    value="1"
-                    required
-                  />
-                </div>
-              </div>
-              <p class="total-price">
-                Total: UAH <span id="total-price">3350</span>
-              </p>
-
-              <div class="collection-order-form-button">
-                <a href="#our-collection">Continue Shopping</a>
-                <button type="submit">Buy Now</button>
-              </div>
-            </form>-->
           </div>
         </div>
         <h3 class="collection-model-text">Women's blouse Gorgany</h3>
-        <p class="collection-price">UAH <span id="unit-price">3350</span></p>
+        <p class="collection-price">UAH <span data-unit-price>3350</span></p>
       </li>
 
       <li class="collection-item">
@@ -504,18 +548,27 @@
                 class="collection-model"
                 src="/my-command-project-test/assets/desk-collection-3-8a453502.jpg"
                 alt="Women's white long-sleeved blouse with embroidery"
+                loading="lazy"
               />
             </picture>
-            <div class="favorite-icon">
-              <svg height="24" width="24">
+            <button
+              class="favorite-icon"
+              type="button"
+              aria-label="Add Women's blouse Crimea to favorites"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#inr-heart"></use>
               </svg>
-            </div>
-            <div class="backet-icon" id="backet-icon">
-              <svg height="24" width="24">
+            </button>
+            <button
+              class="backet-icon"
+              type="button"
+              aria-label="Add Women's blouse Crimea to cart"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#lnr-cart"></use>
               </svg>
-            </div>
+            </button>
           </div>
 
           <div class="card-back">
@@ -525,43 +578,10 @@
               This elegant blouse offers both comfort and sophistication, making
               it perfect for any occasion. Available in various sizes.
             </p>
-
-            <!--  <form class="collection-order-form-box">
-              <div class="collection-order-form">
-                <div class="collection-order-item">
-                  <label for="size">Size:</label>
-                  <select id="size">
-                    <option value="small">S</option>
-                    <option value="medium">M</option>
-                    <option value="large">L</option>
-                  </select>
-                </div>
-                <div class="collection-order-item">
-                  <label for="quantity">Quantity:</label>
-                  <input
-                    type="number"
-                    id="quantity"
-                    name="quantity"
-                    min="1"
-                    max="10"
-                    value="1"
-                    required
-                  />
-                </div>
-              </div>
-              <p class="total-price">
-                Total: UAH <span id="total-price">4000</span>
-              </p>
-
-              <div class="collection-order-form-button">
-                <a href="#our-collection">Continue Shopping</a>
-                <button type="submit">Buy Now</button>
-              </div>
-            </form>-->
           </div>
         </div>
         <h3 class="collection-model-text">Women's blouse Crimea</h3>
-        <p class="collection-price">UAH <span id="unit-price">4000</span></p>
+        <p class="collection-price">UAH <span data-unit-price>4000</span></p>
       </li>
 
       <li class="collection-item">
@@ -583,19 +603,28 @@
               <img
                 class="collection-model"
                 src="/my-command-project-test/assets/desk-collection-4-0caea852.jpg"
-                alt="men's beige long-sleeved blouse with embroidery"
+                alt="Men's beige long-sleeved blouse with embroidery"
+                loading="lazy"
               />
             </picture>
-            <div class="favorite-icon">
-              <svg height="24" width="24">
+            <button
+              class="favorite-icon"
+              type="button"
+              aria-label="Add Men's shirt Verkhovina to favorites"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#inr-heart"></use>
               </svg>
-            </div>
-            <div class="backet-icon" id="backet-icon">
-              <svg height="24" width="24">
+            </button>
+            <button
+              class="backet-icon"
+              type="button"
+              aria-label="Add Men's shirt Verkhovina to cart"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#lnr-cart"></use>
               </svg>
-            </div>
+            </button>
           </div>
 
           <div class="card-back">
@@ -605,43 +634,10 @@
               heritage designs. Perfect for both casual and formal occasions.
               Available in multiple sizes.
             </p>
-
-            <!--  <form class="collection-order-form-box">
-              <div class="collection-order-form">
-                <div class="collection-order-item">
-                  <label for="size">Size:</label>
-                  <select id="size">
-                    <option value="small">S</option>
-                    <option value="medium">M</option>
-                    <option value="large">L</option>
-                  </select>
-                </div>
-                <div class="collection-order-item">
-                  <label for="quantity">Quantity:</label>
-                  <input
-                    type="number"
-                    id="quantity"
-                    name="quantity"
-                    min="1"
-                    max="10"
-                    value="1"
-                    required
-                  />
-                </div>
-              </div>
-              <p class="total-price">
-                Total: UAH <span id="total-price">3100</span>
-              </p>
-
-              <div class="collection-order-form-button">
-                <a href="#our-collection">Continue Shopping</a>
-                <button type="submit">Buy Now</button>
-              </div>
-            </form>-->
           </div>
         </div>
         <h3 class="collection-model-text">Men's shirt Verkhovina</h3>
-        <p class="collection-price">UAH <span id="unit-price">3100</span></p>
+        <p class="collection-price">UAH <span data-unit-price>3100</span></p>
       </li>
 
       <li class="collection-item">
@@ -663,19 +659,28 @@
               <img
                 class="collection-model"
                 src="/my-command-project-test/assets/desk-collection-5-aa792da9.jpg"
-                alt="men's black long-sleeved blouse with embroidery"
+                alt="Men's black long-sleeved blouse with embroidery"
+                loading="lazy"
               />
             </picture>
-            <div class="favorite-icon">
-              <svg height="24" width="24">
+            <button
+              class="favorite-icon"
+              type="button"
+              aria-label="Add Mountain men's shirt to favorites"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#inr-heart"></use>
               </svg>
-            </div>
-            <div class="backet-icon" id="backet-icon">
-              <svg height="24" width="24">
+            </button>
+            <button
+              class="backet-icon"
+              type="button"
+              aria-label="Add Mountain men's shirt to cart"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#lnr-cart"></use>
               </svg>
-            </div>
+            </button>
           </div>
 
           <div class="card-back">
@@ -685,43 +690,10 @@
               outdoor activities. Stylish and functional, this shirt is a
               must-have for any wardrobe. Available in various sizes.
             </p>
-
-            <!-- <form class="collection-order-form-box">
-              <div class="collection-order-form">
-                <div class="collection-order-item">
-                  <label for="size">Size:</label>
-                  <select id="size">
-                    <option value="small">S</option>
-                    <option value="medium">M</option>
-                    <option value="large">L</option>
-                  </select>
-                </div>
-                <div class="collection-order-item">
-                  <label for="quantity">Quantity:</label>
-                  <input
-                    type="number"
-                    id="quantity"
-                    name="quantity"
-                    min="1"
-                    max="10"
-                    value="1"
-                    required
-                  />
-                </div>
-              </div>
-              <p class="total-price">
-                Total: UAH <span id="total-price">3300</span>
-              </p>
-
-              <div class="collection-order-form-button">
-                <a href="#our-collection">Continue Shopping</a>
-                <button type="submit">Buy Now</button>
-              </div>
-            </form> -->
           </div>
         </div>
         <h3 class="collection-model-text">Mountain men's shirt</h3>
-        <p class="collection-price">UAH <span id="unit-price">3300</span></p>
+        <p class="collection-price">UAH <span data-unit-price>3300</span></p>
       </li>
 
       <li class="collection-item">
@@ -743,19 +715,28 @@
               <img
                 class="collection-model"
                 src="/my-command-project-test/assets/desk-collection-6-b6645933.jpg"
-                alt="men's white long-sleeved blouse with embroidery"
+                alt="Men's white long-sleeved blouse with embroidery"
+                loading="lazy"
               />
             </picture>
-            <div class="favorite-icon">
-              <svg height="24" width="24">
+            <button
+              class="favorite-icon"
+              type="button"
+              aria-label="Add Men's shirt Yasen to favorites"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#inr-heart"></use>
               </svg>
-            </div>
-            <div class="backet-icon" id="backet-icon">
-              <svg height="24" width="24">
+            </button>
+            <button
+              class="backet-icon"
+              type="button"
+              aria-label="Add Men's shirt Yasen to cart"
+            >
+              <svg height="24" width="24" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#lnr-cart"></use>
               </svg>
-            </div>
+            </button>
           </div>
 
           <div class="card-back">
@@ -765,83 +746,68 @@
               comfortable fit. Ideal for both casual and formal occasions, this
               shirt is a wardrobe essential. Available in various sizes.
             </p>
-
-            <!-- <form class="collection-order-form-box">
-              <div class="collection-order-form">
-                <div class="collection-order-item">
-                  <label for="size">Size:</label>
-                  <select id="size">
-                    <option value="small">S</option>
-                    <option value="medium">M</option>
-                    <option value="large">L</option>
-                  </select>
-                </div>
-                <div class="collection-order-item">
-                  <label for="quantity">Quantity:</label>
-                  <input
-                    type="number"
-                    id="quantity"
-                    name="quantity"
-                    min="1"
-                    max="10"
-                    value="1"
-                    required
-                  />
-                </div>
-              </div>
-              <p class="total-price">
-                Total: UAH <span id="total-price">1700</span>
-              </p>
-
-              <div class="collection-order-form-button">
-                <a href="#our-collection">Continue Shopping</a>
-                <button type="submit">Buy Now</button>
-              </div>
-            </form> -->
           </div>
         </div>
         <h3 class="collection-model-text">Men's shirt Yasen</h3>
-        <p class="collection-price">UAH <span id="unit-price">1700</span></p>
+        <p class="collection-price">UAH <span data-unit-price>1700</span></p>
       </li>
     </ul>
   </div>
 </section>
 
-      <section class="section">
+      <section class="section your-order-section" aria-labelledby="order-subtitle">
   <div class="order-section">
-    <div class="order-img-girl"></div>
+    <div
+      class="order-img-girl"
+      role="img"
+      aria-label="Decorative banner of a woman in an embroidered shirt"
+    ></div>
     <div class="container">
       <div class="order-form-desc">
         <div class="order-form-box" id="customer-order">
-          <h2 class="order-subtitle">
+          <h2 class="order-subtitle" id="order-subtitle">
             <span class="order-orange-word">Your order</span> is our priority:
             Personalized approach and quality of service
           </h2>
 
-          <form class="order-forms">
+          <form class="order-forms" aria-label="Custom order form">
             <div class="order-form-input-box">
+              <label class="order-form-label" for="order-user-name"
+                >Full name</label
+              >
               <input
+                id="order-user-name"
                 class="order-form-input"
                 type="text"
                 name="user-name"
-                pattern="[a-zA-ZА-Яа-яїЇіІєЄ'Ґґ]+"
+                pattern="[a-zA-ZА-Яа-яїЇіІєЄ'Ґґ\s-]+"
                 placeholder="Enter your full name"
+                autocomplete="name"
                 required
               />
             </div>
 
             <div class="order-form-input-box">
+              <label class="order-form-label" for="order-user-email"
+                >Email</label
+              >
               <input
+                id="order-user-email"
                 class="order-form-input"
                 type="email"
                 name="user-email"
                 placeholder="Enter your email"
+                autocomplete="email"
                 required
               />
             </div>
 
             <div class="order-form-wrapper-comment">
+              <label class="order-form-label" for="order-user-comment"
+                >Comments</label
+              >
               <textarea
+                id="order-user-comment"
                 class="order-form-input order-form-comment"
                 name="user-comment"
                 placeholder="Comments"
@@ -850,12 +816,8 @@
             </div>
 
             <button class="order-form-button" type="submit">
-              Send<svg
-                class="order-icon"
-                width="24"
-                height="20"
-                aria-label="icon-arrow"
-              >
+              Send
+              <svg class="order-icon" width="24" height="20" aria-hidden="true">
                 <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-arrow"></use>
               </svg>
             </button>
@@ -876,7 +838,8 @@
             <img
               class="orders-img"
               src="/my-command-project-test/assets/desk-order-f231b417.jpg"
-              alt="Ukrainiane woman shirt"
+              alt="Ukrainian woman wearing an embroidered vyshyvanka"
+              loading="lazy"
             />
           </picture>
         </div>
@@ -885,9 +848,15 @@
   </div>
 </section>
 
-      <section class="section testimonials-section" id="testimonials">
+      <section
+  class="section testimonials-section"
+  id="testimonials"
+  aria-labelledby="testimonials-title"
+>
   <div class="container">
-    <h2 class="section-title testimonials-title">Testimonials</h2>
+    <h2 class="section-title testimonials-title" id="testimonials-title">
+      Testimonials
+    </h2>
     <div class="testimonials-list-slider">
       <ul class="testimonials-list">
         <li class="testimonials-item">
@@ -898,11 +867,12 @@
           >
             <img
               class="testimonials-foto"
-              srcset="/my-command-project-test/assets/maria-tkachuk@2x-926d3cde.png 2x"
+              srcset="/my-command-project-test/assets/maria-tkachuk@1x-0cfb4f26.png 1x, /my-command-project-test/assets/maria-tkachuk@2x-926d3cde.png 2x"
               src="/my-command-project-test/assets/maria-tkachuk@1x-0cfb4f26.png"
-              alt="Maria Tkachuk photo"
+              alt="Portrait of Maria Tkachuk"
               width="64"
               height="64"
+              loading="lazy"
             />
 
             <h3 class="testimonials-subtitle">Maria Tkachuk</h3>
@@ -923,11 +893,12 @@
           >
             <img
               class="testimonials-foto"
-              srcset="/my-command-project-test/assets/sergey-rybachok@2x-b957695e.png 2x"
+              srcset="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAACxMAAAsTAQCanBgAAALrUExURUdwTOzn04mJh1ZWWhISJw4MJg4SImdnZh8fIgcFFe/r1/3+/Zucnfj48NbUzZydn5ycnuvp5jI0PGRra7azp8nGvgwQF6Cho8/P05eXmZWWk1JYW2NmZ0hOUsLFwf7//w0RF/n9/fLy6x8hJfv89z9ARv7+/v7+/vv9/RIZIgsRGaKjpA0UGg8UG5ydnnl4e5OcpIKUp83Gsc7Fsvn38NvY0IaIfayrnf7+/vv7+wsOEn6DhxkeJjw8Qv3+/ubi0/z+++LgzZORlMO6qOLdx0VHR+He0c7U3Obm3EdwTBAaF////xAWHRMaIw0RFv///hEYIf3//g8TGv7/+xYdJq+wsaeoqR8lMbKyswsOFP39+KChoRkeKf389Kytrv3+/CIoNCUrOfr69P7//6KjpRwiLC0yQbe3tqmqrZ2eoFRfX6WmqaSlpqmqqtLLt8zGsfz57ikvPubi0tnc3fT06NrTv1pdYkBETdLU1WFbXVpkZeHe2ci/q0VBRLa1tPj17rq5utPQxFRQUby8utbUy8TExO3r4zE3Rbm0pTg+SZSWmGZnaGViY+vn27y+voeHgb/Bw6+vrpmam8DBv4GDhfr9/MjKyOXk4Gdxbtna1N/d0N3Yx+br8Ofl2cjEuk1aXIeJjUhLU+PcyM7KwDQyNb64pol4dF9raZ2cm3t/f+vw9L+7rPfq14OBeGlvc46Nj8zO0ODk6XhzcsrHv9C9sXFvaYyMgrGxoqWjoo+TlHl4ez45PXB3dfbx4pibk3JgYK6qm6yUi3FtcIJ/ftPFs/zz5FBGR6Gfj5CSh72ilfHx7a22udrh6ufm5My3q/P2+aGcl5ScpvDy9IOUpoq3kXhqZLrCz6SllaOMhZaWicG9su7t6/Lr35WMhp+uvHmImamlmrOelHR+iNPc5pCAesLP3smwo5qEfX19csOomigoK5Sls8PCtIVvZpemm667yBobH9vn88fRwOXw+mpbVpugqoechICphneihUpS8qcAAABJdFJOUwD9Jv8FBAcBAgP/72uEWaPgIhrXRyOM8BSThGiuh4rf23FiJ6Hw0LCR7+/gbbrRTrLYmuDQi+DowJJHdeDR4KHA3+Dg4MHg4KGh9NxRAAALzElEQVRYw72Yd1RTWxbGRVJusLfnU5++3uvMa9N7W2NQQgjEG0IghBISkpgOAUJCpAWMIAEpQXqVqoCA9KqCIkqzYu/P+mbmz9nnBrA8sM1a860kwGLd3/r2t/c5uffMm/d/EXUeFb3semUICMMwGohMo8FvGBV7NSsYbdk7H334wZu+oDc/+HDRO8sABf94OTcYbfEv3/Td6DsjBoPB+917i2kvUyRgXl+0wHcWWfG/LF4GtqgvFg1tDgzYwh1UDotWYS+CAs7bs2OgNitPHpbn8LfF5OeSUMK/mN2NL1N5Gmf2ZKryTKnfz38OCThz2AFDPK6Sx8Bb8uQZ2bHfL6Rh1GdxsI985+KAmPCJO6l0qZOWhkW0uT2Bn/d8nwVCbcP1qnRtxLWJ0+/NSQLON4xngxjMFhnulJ9uaK1wkn1Do87Vrt9DCE+iNjKsIAU7QGvlWVFxyhZuT77J1H7Ngav/B3k2T+DnW7mNOQtoMN7RaO6aPIUDicdt6emRZmfEXpNz+WkbyNgsfkjvOMgz+LynimNYB0uNZnNIQu24jW9l8JgyJydJts1QoeLydYYNP50CDFsll8szog/xeU8m47vNmBve3Nwcbrwae4hhhf5nGjJl+nKVTJmoX7Ds6SGgUsl/lMvz5IdOHeIznuAwtJ0jI0WXRsLDe4vOHILZ5spv5etlsRIEYvyB/BQJwxbnyfNUGUqlEjwxNm5mMjZuJEj6/JNH9nV3HzkT7thWN6S3WpncxIY8p/owGZcPDXj7ydZRsVVfZ2ZKpCqn09Fpaae4OHRvI5DAUP6VKwDat288wdhrrNPhMJJcabuqtVDG9N3M5C14/fGUoPM/l6oyVVKJ/HS0TmeLluFMHg/n8XjWo+VH9u07cuTI+aKQXqhukgdLBXcoLJ/oV+I8vh73XfREbdgqaZgqL1MqyYPAdWlpNiUXRljP51sHY/ch0pWOh0ZNeHh4BQ/WCTMxUxl9TY7zlUqcseD1RyTYyBYDKFMVBqAME4AybNGHDkWf1qcKczprQ0IudZyfLAJMc0E9AvGibVx+hQHHlUqeL76Ihj1KiPS1NEyikpRLMjIyMtN16aZ0RVZWdKJ+W05TeG5cTEHvQ2NzQUF4SEEkDKUvbsvA8fpbfK5NjvtyHR5NJZW2UiKRSrrDCg2JiXKTSWcypNeUlWUltkTvTBvq6kxI6Dh4/erDjo5LxlNoxeFyE86bKOdzMwx8Btdp5UxtEHV3N3DCYg1KfaIh35Sdn56WVVYWfVqWkb/vfNGl81euXx+/er2jY78VOWLadDizr5yLw0oA0AYydaayP4eFSaUESBZt2JuffSu/WlGDQLLsq1fBzsGDB28XXbnSprOiDZeJ40x8rJCP67kMnizzO9I0iDa/MAzU3V0o5zKVhuy9J8tP7kxVZEXv6ZFl97YhzvnxkaKD4704Dw277+bNPH5fLNfKhCFpia1bPjWUGLayvVAqLQyThsmVSpthb3Z5YfnJbdqawT09p4fa2trOn79aVNQ2cvt2F4/HsIvHbS/HAcTAs2vV66ZAVPLaiT6Trb0vdmyyb6yh4VY+WIrYplWkOe2RbysaH799aWSkrfd2x8gZxtS3CZPBbWjHwZCVP5agXm/vGxUjv3HAki2fqG+or6uzWCxD2XuzT0akarU6pz2Jut6H42AnJNzYUVTAsa9npl6P8yfq+ThXJsusU6vfINPsEZFW7KpoP3ltoqG+v7++tDQlKTVdUa1VaDMcWpS62rqKOmPzjea25rs3uuxbAlcllXHHJvn8TGlhX4JavWIaRPmuwtJwqzW4oZWzn9NalRypzcqqUSjS0tL0/LTwgoIbdz0LCu66eXgarWizssokUhk+2Y7LJA3X6syh6hUkbMrR3p3QpIGsMnS91rQXpnE4S6EYTFcMHz2qCOi86+bm7OLi5+bhrS0bHh4+ZZNK+HjsGM6VSydqm8xB5mkQJXL7jtHLNcPDZVkPHmQNwgQ9eHDvokKnyDo6fEovM9zY5OLi7Ozs5+0T9+PAwIDifsMtGdfUz+c6SfvNu9ShlRRiucE8nr157PgxVmJG9uGzozUXLw7cu3fvYrVWd4rBS+ze07On8J+udBdPPz+frf4xx6pTtye11qfzbRUGU2x/cVBQ0AyIRrp58/jxcyUOe7IDz/1YPXrn7NmzO1Ijbhn4OF+VJ5P1yIx0upsnGNoaE5ObHN/fWJViCeaYD+wKCg0K2h1UXEmaAlF+dvzcuQutcpmJFX+sunr07M3jP9w3GVTReLShhclgHq10oTt7eiBQXJw6pTQlpfQAqDg0qLi4OCh01woSsUtOg0psLaadFwcGtJcvX75z+P79/EID7CeDkPfhXDcwhED+cRqN+sCBXXYVF8M7FIHsjqikr6CyC62SSUtw2XCZdnR09PCJE2N99UmpME01NQMajYefh4cPiggs5arVQYTQj1CkN2bav+EOxF3S11cosekGq4/FH/vhxIl/VViSdqSmVldrD8fFeHiAHwAR0sC1QbvtAtbu3eunlj9GXnx59I5wCDZaVfne9MgLavUFAFlKIiKjoiKjdlzQ+PvYQVv94eUfU5kc35gDOVVCcaGhu3evm9ojMfKqi5fZ/e2S2LF+S5SpEa4rBhBwIiMDIgK2q+P8fbyRfOysmGbO0FAJZ//+/cLkZGA2zp9e/TTK3xWRk2Gxl7pKD8SzazVxMUH/+fcPXgERbHZERICXJmYrAnnYY/L38fF3TEhI6Kxt6krJqaqqil9KIU+DSN9WD9XFtlssKZ2O5qYcsN04w4k8FodAHn5E35AnHw+NOSEhJARehKayRrWRVgaac+vqLZYusyY3RSgQlARHbd++k9C2nBh/guOJSKi+rd4e8Y1VOTBNTU21tZ2dX858jVDJFDUakK6K2oRwY05yiXg/a8eOnduQUlMrAQQcGCUgofZ5eHvmsAIDA0UCjjA5Pv5P05URIa3XOGqMFWcsZsfK+GROEosdiQztQKg4/62I4+yMSH6I5elXyWazWCwvr0CRSLSQNHMfAct2+fu5mpAzZ2rNpY1CESsgIAK1niCxfPx9EIdOd3azo7y9Pc2HvQiBq9XzH7tto5JJ6+OazRUh4QlVJQIvNqQcEBkZtX0n2BL6+3v4wX5Ed3UhSERWTWyAgNzFnDWkx25sYNte/r5G7XijIMGSvN8ricVC/QoIiAIJwZCbC53uuomONiXClVsjCzjB7u4i8aePG0J3EaR1xtxc79ymqmR3r6QkdhI7ghXMRhMp9kMcV9dNW2BTciFc+fnlsL2AIxKJBQtJT91pkSl/LYhzLK2KLxEEg5KQAqKAJPLzdEYcEAKBK7CUywZDiPMp5albZCqN/O77IV3xQg7HPRhSRMVBbRAUy8/N1dVOohOWUH0FEA9wxKvnk56+a8dolHVQl0AgdkdhE3mDItgsHxfkZhOQXKcsubl5iyAegUCwkPKTu3/Im7IGDAEIHLG8WHZaUrDI28XuBz6mOW6ejcDhcNZSyD99RoK8KUugMoFI5B4cCLUloe4FipM9UTF2GH2qMjfnA2isl8zGIWKifCFEHAAFQuuAwwoW53i4AcSe9qbpjJzVIoHwCwqFhs3+UAOeBGIxjL27CJkCVrB7ylREBIuIG82TRsRZQiHN8aBFkNaimBCMaJ6Xu7jJXtaWTVu2IB4dWPD246yZkzNFWrhaQIgI3UssKPV0RlfSUdhb0FASf37862dwCBKZMn+pUMgREqTgYDEnxw1hXFwQZot9BOj0z9+lkGjUZz8ckymUhUuFAjGHI3Z3d+cIU5xdidajwuyWXD/5jEJwqM957CdR5q9ZzUFCuEqIlr6J4CBLdOePX1sO7aI99wgBkQC1cClHWAIlctTQLlScvf9bPgEMiUR+sUMNDAMUZeWSpfHJyZxcNDouds5br/2KgqrCqC9+VkMGFGX+l2u/+u1vEOattz5/7bN3KcjMC1T1pCsaGXJ/UiQyOo966fMsOMwik0mEKOiDDBjqvHnUVzkbwwjZD8Yw7JVP2R6dtf0PR3Uvrf8Cj7EsU9KJSgsAAAAASUVORK5CYII= 1x, /my-command-project-test/assets/sergey-rybachok@2x-b957695e.png 2x"
               src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAACxMAAAsTAQCanBgAAALrUExURUdwTOzn04mJh1ZWWhISJw4MJg4SImdnZh8fIgcFFe/r1/3+/Zucnfj48NbUzZydn5ycnuvp5jI0PGRra7azp8nGvgwQF6Cho8/P05eXmZWWk1JYW2NmZ0hOUsLFwf7//w0RF/n9/fLy6x8hJfv89z9ARv7+/v7+/vv9/RIZIgsRGaKjpA0UGg8UG5ydnnl4e5OcpIKUp83Gsc7Fsvn38NvY0IaIfayrnf7+/vv7+wsOEn6DhxkeJjw8Qv3+/ubi0/z+++LgzZORlMO6qOLdx0VHR+He0c7U3Obm3EdwTBAaF////xAWHRMaIw0RFv///hEYIf3//g8TGv7/+xYdJq+wsaeoqR8lMbKyswsOFP39+KChoRkeKf389Kytrv3+/CIoNCUrOfr69P7//6KjpRwiLC0yQbe3tqmqrZ2eoFRfX6WmqaSlpqmqqtLLt8zGsfz57ikvPubi0tnc3fT06NrTv1pdYkBETdLU1WFbXVpkZeHe2ci/q0VBRLa1tPj17rq5utPQxFRQUby8utbUy8TExO3r4zE3Rbm0pTg+SZSWmGZnaGViY+vn27y+voeHgb/Bw6+vrpmam8DBv4GDhfr9/MjKyOXk4Gdxbtna1N/d0N3Yx+br8Ofl2cjEuk1aXIeJjUhLU+PcyM7KwDQyNb64pol4dF9raZ2cm3t/f+vw9L+7rPfq14OBeGlvc46Nj8zO0ODk6XhzcsrHv9C9sXFvaYyMgrGxoqWjoo+TlHl4ez45PXB3dfbx4pibk3JgYK6qm6yUi3FtcIJ/ftPFs/zz5FBGR6Gfj5CSh72ilfHx7a22udrh6ufm5My3q/P2+aGcl5ScpvDy9IOUpoq3kXhqZLrCz6SllaOMhZaWicG9su7t6/Lr35WMhp+uvHmImamlmrOelHR+iNPc5pCAesLP3smwo5qEfX19csOomigoK5Sls8PCtIVvZpemm667yBobH9vn88fRwOXw+mpbVpugqoechICphneihUpS8qcAAABJdFJOUwD9Jv8FBAcBAgP/72uEWaPgIhrXRyOM8BSThGiuh4rf23FiJ6Hw0LCR7+/gbbrRTrLYmuDQi+DowJJHdeDR4KHA3+Dg4MHg4KGh9NxRAAALzElEQVRYw72Yd1RTWxbGRVJusLfnU5++3uvMa9N7W2NQQgjEG0IghBISkpgOAUJCpAWMIAEpQXqVqoCA9KqCIkqzYu/P+mbmz9nnBrA8sM1a860kwGLd3/r2t/c5uffMm/d/EXUeFb3semUICMMwGohMo8FvGBV7NSsYbdk7H334wZu+oDc/+HDRO8sABf94OTcYbfEv3/Td6DsjBoPB+917i2kvUyRgXl+0wHcWWfG/LF4GtqgvFg1tDgzYwh1UDotWYS+CAs7bs2OgNitPHpbn8LfF5OeSUMK/mN2NL1N5Gmf2ZKryTKnfz38OCThz2AFDPK6Sx8Bb8uQZ2bHfL6Rh1GdxsI985+KAmPCJO6l0qZOWhkW0uT2Bn/d8nwVCbcP1qnRtxLWJ0+/NSQLON4xngxjMFhnulJ9uaK1wkn1Do87Vrt9DCE+iNjKsIAU7QGvlWVFxyhZuT77J1H7Ngav/B3k2T+DnW7mNOQtoMN7RaO6aPIUDicdt6emRZmfEXpNz+WkbyNgsfkjvOMgz+LynimNYB0uNZnNIQu24jW9l8JgyJydJts1QoeLydYYNP50CDFsll8szog/xeU8m47vNmBve3Nwcbrwae4hhhf5nGjJl+nKVTJmoX7Ds6SGgUsl/lMvz5IdOHeIznuAwtJ0jI0WXRsLDe4vOHILZ5spv5etlsRIEYvyB/BQJwxbnyfNUGUqlEjwxNm5mMjZuJEj6/JNH9nV3HzkT7thWN6S3WpncxIY8p/owGZcPDXj7ydZRsVVfZ2ZKpCqn09Fpaae4OHRvI5DAUP6VKwDat288wdhrrNPhMJJcabuqtVDG9N3M5C14/fGUoPM/l6oyVVKJ/HS0TmeLluFMHg/n8XjWo+VH9u07cuTI+aKQXqhukgdLBXcoLJ/oV+I8vh73XfREbdgqaZgqL1MqyYPAdWlpNiUXRljP51sHY/ch0pWOh0ZNeHh4BQ/WCTMxUxl9TY7zlUqcseD1RyTYyBYDKFMVBqAME4AybNGHDkWf1qcKczprQ0IudZyfLAJMc0E9AvGibVx+hQHHlUqeL76Ihj1KiPS1NEyikpRLMjIyMtN16aZ0RVZWdKJ+W05TeG5cTEHvQ2NzQUF4SEEkDKUvbsvA8fpbfK5NjvtyHR5NJZW2UiKRSrrDCg2JiXKTSWcypNeUlWUltkTvTBvq6kxI6Dh4/erDjo5LxlNoxeFyE86bKOdzMwx8Btdp5UxtEHV3N3DCYg1KfaIh35Sdn56WVVYWfVqWkb/vfNGl81euXx+/er2jY78VOWLadDizr5yLw0oA0AYydaayP4eFSaUESBZt2JuffSu/WlGDQLLsq1fBzsGDB28XXbnSprOiDZeJ40x8rJCP67kMnizzO9I0iDa/MAzU3V0o5zKVhuy9J8tP7kxVZEXv6ZFl97YhzvnxkaKD4704Dw277+bNPH5fLNfKhCFpia1bPjWUGLayvVAqLQyThsmVSpthb3Z5YfnJbdqawT09p4fa2trOn79aVNQ2cvt2F4/HsIvHbS/HAcTAs2vV66ZAVPLaiT6Trb0vdmyyb6yh4VY+WIrYplWkOe2RbysaH799aWSkrfd2x8gZxtS3CZPBbWjHwZCVP5agXm/vGxUjv3HAki2fqG+or6uzWCxD2XuzT0akarU6pz2Jut6H42AnJNzYUVTAsa9npl6P8yfq+ThXJsusU6vfINPsEZFW7KpoP3ltoqG+v7++tDQlKTVdUa1VaDMcWpS62rqKOmPzjea25rs3uuxbAlcllXHHJvn8TGlhX4JavWIaRPmuwtJwqzW4oZWzn9NalRypzcqqUSjS0tL0/LTwgoIbdz0LCu66eXgarWizssokUhk+2Y7LJA3X6syh6hUkbMrR3p3QpIGsMnS91rQXpnE4S6EYTFcMHz2qCOi86+bm7OLi5+bhrS0bHh4+ZZNK+HjsGM6VSydqm8xB5mkQJXL7jtHLNcPDZVkPHmQNwgQ9eHDvokKnyDo6fEovM9zY5OLi7Ozs5+0T9+PAwIDifsMtGdfUz+c6SfvNu9ShlRRiucE8nr157PgxVmJG9uGzozUXLw7cu3fvYrVWd4rBS+ze07On8J+udBdPPz+frf4xx6pTtye11qfzbRUGU2x/cVBQ0AyIRrp58/jxcyUOe7IDz/1YPXrn7NmzO1Ijbhn4OF+VJ5P1yIx0upsnGNoaE5ObHN/fWJViCeaYD+wKCg0K2h1UXEmaAlF+dvzcuQutcpmJFX+sunr07M3jP9w3GVTReLShhclgHq10oTt7eiBQXJw6pTQlpfQAqDg0qLi4OCh01woSsUtOg0psLaadFwcGtJcvX75z+P79/EID7CeDkPfhXDcwhED+cRqN+sCBXXYVF8M7FIHsjqikr6CyC62SSUtw2XCZdnR09PCJE2N99UmpME01NQMajYefh4cPiggs5arVQYTQj1CkN2bav+EOxF3S11cosekGq4/FH/vhxIl/VViSdqSmVldrD8fFeHiAHwAR0sC1QbvtAtbu3eunlj9GXnx59I5wCDZaVfne9MgLavUFAFlKIiKjoiKjdlzQ+PvYQVv94eUfU5kc35gDOVVCcaGhu3evm9ojMfKqi5fZ/e2S2LF+S5SpEa4rBhBwIiMDIgK2q+P8fbyRfOysmGbO0FAJZ//+/cLkZGA2zp9e/TTK3xWRk2Gxl7pKD8SzazVxMUH/+fcPXgERbHZERICXJmYrAnnYY/L38fF3TEhI6Kxt6krJqaqqil9KIU+DSN9WD9XFtlssKZ2O5qYcsN04w4k8FodAHn5E35AnHw+NOSEhJARehKayRrWRVgaac+vqLZYusyY3RSgQlARHbd++k9C2nBh/guOJSKi+rd4e8Y1VOTBNTU21tZ2dX858jVDJFDUakK6K2oRwY05yiXg/a8eOnduQUlMrAQQcGCUgofZ5eHvmsAIDA0UCjjA5Pv5P05URIa3XOGqMFWcsZsfK+GROEosdiQztQKg4/62I4+yMSH6I5elXyWazWCwvr0CRSLSQNHMfAct2+fu5mpAzZ2rNpY1CESsgIAK1niCxfPx9EIdOd3azo7y9Pc2HvQiBq9XzH7tto5JJ6+OazRUh4QlVJQIvNqQcEBkZtX0n2BL6+3v4wX5Ed3UhSERWTWyAgNzFnDWkx25sYNte/r5G7XijIMGSvN8ricVC/QoIiAIJwZCbC53uuomONiXClVsjCzjB7u4i8aePG0J3EaR1xtxc79ymqmR3r6QkdhI7ghXMRhMp9kMcV9dNW2BTciFc+fnlsL2AIxKJBQtJT91pkSl/LYhzLK2KLxEEg5KQAqKAJPLzdEYcEAKBK7CUywZDiPMp5albZCqN/O77IV3xQg7HPRhSRMVBbRAUy8/N1dVOohOWUH0FEA9wxKvnk56+a8dolHVQl0AgdkdhE3mDItgsHxfkZhOQXKcsubl5iyAegUCwkPKTu3/Im7IGDAEIHLG8WHZaUrDI28XuBz6mOW6ejcDhcNZSyD99RoK8KUugMoFI5B4cCLUloe4FipM9UTF2GH2qMjfnA2isl8zGIWKifCFEHAAFQuuAwwoW53i4AcSe9qbpjJzVIoHwCwqFhs3+UAOeBGIxjL27CJkCVrB7ylREBIuIG82TRsRZQiHN8aBFkNaimBCMaJ6Xu7jJXtaWTVu2IB4dWPD246yZkzNFWrhaQIgI3UssKPV0RlfSUdhb0FASf37862dwCBKZMn+pUMgREqTgYDEnxw1hXFwQZot9BOj0z9+lkGjUZz8ckymUhUuFAjGHI3Z3d+cIU5xdidajwuyWXD/5jEJwqM957CdR5q9ZzUFCuEqIlr6J4CBLdOePX1sO7aI99wgBkQC1cClHWAIlctTQLlScvf9bPgEMiUR+sUMNDAMUZeWSpfHJyZxcNDouds5br/2KgqrCqC9+VkMGFGX+l2u/+u1vEOattz5/7bN3KcjMC1T1pCsaGXJ/UiQyOo966fMsOMwik0mEKOiDDBjqvHnUVzkbwwjZD8Yw7JVP2R6dtf0PR3Uvrf8Cj7EsU9KJSgsAAAAASUVORK5CYII="
-              alt="Sergey Rybachok photo"
+              alt="Portrait of Sergey Rybachok"
               width="64"
               height="64"
+              loading="lazy"
             />
 
             <h3 class="testimonials-subtitle">Sergey Rybachok</h3>
@@ -948,11 +919,12 @@
           >
             <img
               class="testimonials-foto"
-              srcset="/my-command-project-test/assets/natalia-chatuk@2x-c3b22f2b.png 2x"
+              srcset="/my-command-project-test/assets/natalia-chatuk@1x-da8c9b3b.png 1x, /my-command-project-test/assets/natalia-chatuk@2x-c3b22f2b.png 2x"
               src="/my-command-project-test/assets/natalia-chatuk@1x-da8c9b3b.png"
-              alt="Natalia Chatuk photo"
+              alt="Portrait of Natalia Chatuk"
               width="64"
               height="64"
+              loading="lazy"
             />
 
             <h3 class="testimonials-subtitle">Natalia Chatuk</h3>
@@ -975,28 +947,30 @@
     <footer class="footer" id="footer">
   <div class="footer-container">
     <div class="container">
-      <div class="footer-nav-container">
+      <nav class="footer-nav-container" aria-label="Footer navigation">
         <ul class="footer-nav-list">
           <li class="footer-nav-list-item">
-            <a class="footer-nav-list-link" href="#about-us">About us</a>
+            <a class="footer-nav-list-link nav-list-link" href="#about-us"
+              >About us</a
+            >
           </li>
           <li class="footer-nav-list-item">
-            <a class="footer-nav-list-link" href="#our-collection"
+            <a class="footer-nav-list-link nav-list-link" href="#our-collection"
               >Our collection</a
             >
           </li>
           <li class="footer-nav-list-item">
-            <a class="footer-nav-list-link" href="#customer-order"
+            <a class="footer-nav-list-link nav-list-link" href="#customer-order"
               >Customer order</a
             >
           </li>
-          <li class="footer-nav-list-item">
-            <a class="footer-nav-list-link" href="#testimonials"
+          <li class="footer-nav-list-itemm">
+            <a class="footer-nav-list-link nav-list-link" href="#testimonials"
               >Testimonials</a
             >
           </li>
         </ul>
-      </div>
+      </nav>
       <h2 class="footer-company-slogan">
         A touch of <span class="footer-slogan-span">Ukrainian</span> culture in
         every embroidery
@@ -1005,50 +979,73 @@
   </div>
 </footer>
 
-    <div class="backdrop-menu is-open js-menu-container" id="mobile-menu">
+    <div
+  class="backdrop-menu js-menu-container"
+  id="mobile-menu"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Mobile navigation"
+  aria-hidden="true"
+>
   <div class="mobile-menu-modal">
-    <address>
-      <a class="mobile-menu-phone-link" href="tel:+380684439426"
-        >+380 (68) 443-94-26</a
-      >
+    <address class="mobile-menu-address">
+      <a class="mobile-menu-phone-link" href="tel:+380684439426">
+        +380 (68) 443-94-26
+      </a>
     </address>
-    <button class="mobile-menu-btn-close js-close-menu" type="button" aria-label="Close mobile menu">
-      <svg class="mobile-menu-icon-close">
+
+    <button
+      class="mobile-menu-btn-close js-close-menu"
+      type="button"
+      aria-label="Close mobile menu"
+    >
+      <svg
+        class="mobile-menu-icon-close"
+        width="36"
+        height="36"
+        aria-hidden="true"
+      >
         <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-x"></use>
       </svg>
     </button>
-    <ul class="mobile-menu-list">
-      <li class="mobile-menu-item">
-        <a href="#about-us" class="mobile-menu-link">About us</a>
-      </li>
-      <li class="mobile-menu-item">
-        <a href="#our-collection" class="mobile-menu-link">Our collection</a>
-      </li>
-      <li class="mobile-menu-item">
-        <a href="#customer-order" class="mobile-menu-link">Customer-order</a>
-      </li>
-      <li class="mobile-menu-item">
-        <a href="#testimonials" class="mobile-menu-link">Testimonials</a>
-      </li>
-    </ul>
+
+    <nav class="mobile-menu-nav" aria-label="Mobile menu navigation">
+      <ul class="mobile-menu-list">
+        <li class="mobile-menu-item">
+          <a href="#about-us" class="mobile-menu-link">About us</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="#our-collection" class="mobile-menu-link">Our collection</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="#customer-order" class="mobile-menu-link">Customer order</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="#testimonials" class="mobile-menu-link">Testimonials</a>
+        </li>
+      </ul>
+    </nav>
   </div>
 </div>
 
     <!-- ======= Button UP - DOWN ======= -->
-<a class="arrow-up" href="#" id="ToTop" aria-label="Scroll to top">
-  <svg width="25" height="25">
+<a class="arrow-up" href="#top" id="ToTop" aria-label="Scroll to top">
+  <svg width="25" height="25" aria-hidden="true">
     <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-arrow-up2"></use>
   </svg>
 </a>
-<a class="arrow-up arrow-up-two" href="#footer" id="OnBottom" aria-label="Scroll to footer">
-  <svg width="25" height="25">
+<a
+  class="arrow-up arrow-up-two"
+  href="#footer"
+  id="OnBottom"
+  aria-label="Scroll to footer"
+>
+  <svg width="25" height="25" aria-hidden="true">
     <use href="/my-command-project-test/assets/icons-64fd6ad3.svg#icon-arrow-down2"></use>
   </svg>
 </a>
 
-    
-    
-    
+
     
     
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
